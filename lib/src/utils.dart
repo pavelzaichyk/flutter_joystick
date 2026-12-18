@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class ColorUtils {
-  static const Color defaultBaseColor = Colors.grey;
-  static const Color defaultArrowsColor = Colors.white;
-  static const Color defaultStickColor = Colors.blue;
+  static const Color defaultBaseColor = Color(0xFF9E9E9E);
+  static const Color defaultArrowsColor = Color(0xFFFFFFFF);
+  static const Color defaultStickColor = Color(0xFF2196F3);
 
   static Color darken(Color color, [double amount = .1]) {
     assert(amount >= 0 && amount <= 1);

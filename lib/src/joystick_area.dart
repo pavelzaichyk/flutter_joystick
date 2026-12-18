@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import 'joystick.dart';
 import 'joystick_controller.dart';
@@ -82,7 +82,7 @@ class _JoystickAreaState extends State<JoystickArea> {
       child: Container(
         width: double.infinity,
         height: double.infinity,
-        color: Colors.transparent,
+        color: Color(0x00000000),
         child: Stack(
           children: [
             if (widget.child != null) Align(child: widget.child),

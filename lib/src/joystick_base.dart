@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_joystick/flutter_joystick.dart';
 
 class JoystickBase extends StatelessWidget {
@@ -24,7 +24,7 @@ class JoystickBase extends StatelessWidget {
       width: size,
       height: size,
       decoration: BoxDecoration(
-          color: Colors.transparent,
+          color: Color(0x00000000),
           shape: BoxShape.circle,
           boxShadow: baseDecoration.boxShadows),
       child: Stack(

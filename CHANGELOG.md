@@ -1,3 +1,8 @@
+## 0.2.4
+
+- Removed the dependency on the deprecated `package:flutter/material.dart`: the library now uses `package:flutter/widgets.dart` only. The example app uses `material_ui`.
+- Updated the funding links.
+
 ## 0.2.3
 
 - Fixed static analysis warnings: removed the unnecessary library name, added missing type annotations, and replaced deprecated `withOpacity` with `withValues`.
